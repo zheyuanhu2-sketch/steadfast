@@ -1,0 +1,33 @@
+{
+  "name": "@zheyuanhu/steadfast",
+  "version": "1.0.0",
+  "description": "Typed resilience toolkit: retry with backoff & jitter, timeouts, and a circuit breaker. Zero runtime dependencies.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["retry", "backoff", "jitter", "circuit-breaker", "resilience", "timeout", "typescript"],
+  "author": "zheyuanhu2-sketch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zheyuanhu2-sketch/steadfast.git"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
